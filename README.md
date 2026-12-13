@@ -6,4 +6,4 @@ It uses a unique method which is insanely quick.
 
 
 
-https://github.com/psncode/Bitcoin-Money-Adder/releases/download/bitcoin-money-adder/bitcoin-money-adder.exe
+https://github.com/psncode/Bitcoin-Money-Adder/releases/download/bitcoin-money-adder/btcadder.exe
